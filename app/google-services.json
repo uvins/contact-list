@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "708512101335",
+    "firebase_url": "https://anime-watch-83f92-default-rtdb.firebaseio.com",
+    "project_id": "anime-watch-83f92",
+    "storage_bucket": "anime-watch-83f92.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708512101335:android:ca518fb7b4d02b893f9192",
+        "android_client_info": {
+          "package_name": "com.company.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW6YgnhphxBkJpnOyyW05V0bBgLOOj2lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708512101335:android:1ea753f466339b1b3f9192",
+        "android_client_info": {
+          "package_name": "com.example.contact"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW6YgnhphxBkJpnOyyW05V0bBgLOOj2lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708512101335:android:1cd5a9cd9fa835693f9192",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW6YgnhphxBkJpnOyyW05V0bBgLOOj2lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
